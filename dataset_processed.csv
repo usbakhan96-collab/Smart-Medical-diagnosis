@@ -1,0 +1,51 @@
+Disease,Fever,Cough,Headache,Fatigue,Sore Throat
+Flu,Yes,Mild,Yes,Mild,Mild
+Cold,Yes,Yes,No,No,Mild
+Malaria,Yes,No,Mild,Mild,No
+Typhoid,Mild,No,Yes,Yes,No
+Covid-19,Yes,Yes,Mild,Yes,Yes
+Allergy,No,Mild,No,No,Mild
+Dengue,Yes,No,Yes,Yes,No
+Sinus Infection,No,Yes,Yes,No,Yes
+Migraine,No,No,Yes,Mild,No
+Strep Throat,Yes,No,Yes,No,Yes
+Pneumonia,Yes,Mild,Yes,Yes,No
+Bronchitis,Yes,Yes,No,Yes,No
+Asthma,No,Yes,No,Yes,No
+Tuberculosis,Yes,Yes,Mild,Yes,No
+Hypertension,No,No,Yes,Mild,No
+Diabetes,No,No,Mild,Yes,No
+Heart Attack,Yes,No,Yes,Yes,No
+Stroke,Mild,No,Yes,Yes,No
+Hepatitis A,Mild,No,Mild,Yes,No
+Hepatitis B,Yes,No,Yes,Yes,No
+Hepatitis C,Mild,No,Yes,Yes,No
+Anemia,No,No,Mild,Yes,No
+Chickenpox,Yes,No,Yes,Mild,No
+Measles,Yes,Yes,Mild,Mild,Yes
+Mumps,Yes,No,Mild,Yes,No
+Rubella,Mild,Mild,Mild,Yes,Mild
+Tonsillitis,Yes,No,Yes,Yes,Yes
+Scabies,No,No,No,Mild,No
+Ringworm,No,No,No,No,No
+Eczema,No,No,No,No,No
+Psoriasis,No,No,No,No,No
+Depression,No,No,Mild,Yes,No
+Anxiety,No,No,Yes,Mild,No
+Schizophrenia,No,No,Yes,Yes,No
+Bipolar Disorder,No,No,Yes,Yes,No
+Epilepsy,No,No,Yes,Yes,No
+Parkinson's,No,No,Mild,Yes,No
+Alzheimer's,No,No,Yes,Yes,No
+Autism,No,No,No,Yes,No
+ADHD,No,No,No,Yes,No
+Lupus,Yes,No,Yes,Yes,No
+Celiac Disease,No,No,Yes,Yes,No
+IBS,No,No,Yes,Yes,No
+Appendicitis,Mild,No,Mild,Yes,No
+Gastritis,Yes,No,Yes,Mild,No
+Ulcer,No,No,Yes,Yes,No
+Kidney Stones,Yes,No,Yes,Mild,No
+UTI,Yes,No,Yes,Yes,No
+Arthritis,No,No,Yes,Mild,No
+Osteoporosis,No,No,Yes,Yes,No
